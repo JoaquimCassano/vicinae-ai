@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/vicinaehq/vicinae/refs/heads/main/extra/schemas/extension.json",
+  "name": "ai-ask",
+  "title": "AI Ask",
+  "description": "Ask anything, and get a quick answer, without any boring chat interface.",
+  "categories": [],
+  "license": "MIT",
+  "author": "JoaquimCassano",
+  "contributors": [],
+  "pastContributors": [],
+  "icon": "extension_icon.png",
+  "commands": [
+    {
+      "name": "ask",
+      "title": "ask",
+      "subtitle": "Ask anything!",
+      "description": "Returns a wonderful interface with your answer, without the classic AI bullshit.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "question",
+          "placeholder": "What do you want to know?",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "preferences": [],
+  "scripts": {
+    "build": "vici build",
+    "dev": "vici develop"
+  },
+  "dependencies": {
+    "@babel/standalone": "^7.28.5",
+    "@vicinae/api": "^0.15.2",
+    "openai": "^6.7.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
